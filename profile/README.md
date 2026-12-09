@@ -1,8 +1,8 @@
 <p align="center">
-  <a href="https://takesignal.com"><img src="banner-motion-3.png" alt="TakeSignal — networks and cybersecurity, powered by IntelligenZ" width="100%"></a>
+  <a href="https://takesignal.com"><img src="banner-hero-1.png" alt="TakeSignal — networks and cybersecurity, powered by IntelligenZ" width="100%"></a>
 </p>
 
-## Your infrastructure, running itself.
+## Autonomous Action. Human Decision.
 
 TakeSignal is a Portugal-based **AI-native systems integrator**. Our IntelligenZ platform links networks, cloud, security and compliance into one system that predicts failures, acts before they bite, and learns from every incident. Automation stays policy-bound, supervised and evidenced for regulated estates.
 
