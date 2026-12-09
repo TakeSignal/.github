@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://takesignal.com"><img src="banner-hero-1.png" alt="TakeSignal — networks and cybersecurity, powered by IntelligenZ" width="100%"></a>
+  <a href="https://takesignal.com"><img src="banner-synapsium-1.png" alt="TakeSignal — networks and cybersecurity, powered by Synapsium" width="100%"></a>
 </p>
 
 ## Autonomous Action. Human Decision.
 
-TakeSignal is a Portugal-based **AI-native systems integrator**. Our IntelligenZ platform links networks, cloud, security and compliance into one system that predicts failures, acts before they bite, and learns from every incident. Automation stays policy-bound, supervised and evidenced for regulated estates.
+TakeSignal is a Portugal-based **AI-native systems integrator**. Our Synapsium platform links networks, cloud, security and compliance into one system that predicts failures, acts before they bite, and learns from every incident. Automation stays policy-bound, supervised and evidenced for regulated estates.
 
 We use open source the way we run everything else: explicit ownership, version policy, patch cadence, hardening baselines and escalation routes. This is where we publish the pieces we can share.
 
