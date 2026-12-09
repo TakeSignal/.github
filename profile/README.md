@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://takesignal.com"><img src="banner-synapsium-1.png" alt="TakeSignal — networks and cybersecurity, powered by Synapsium" width="100%"></a>
+  <a href="https://takesignal.com"><img src="banner-synapsium-2.png" alt="TakeSignal — networks and cybersecurity, powered by Synapsium" width="100%"></a>
 </p>
 
 ## Autonomous Action. Human Decision.
