@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://takesignal.com"><img src="banner-intelligenz.png" alt="TakeSignal — networks and cybersecurity, powered by IntelligenZ" width="100%"></a>
+  <a href="https://takesignal.com"><img src="banner-cloud-dr.png" alt="TakeSignal — networks and cybersecurity, powered by IntelligenZ" width="100%"></a>
 </p>
 
 ## Your infrastructure, running itself.
